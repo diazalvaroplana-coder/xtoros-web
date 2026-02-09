@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ejemplo-1",
+    "title": "Galería de ejemplo (bórrala cuando quieras)",
+    "date": "2026-02-09",
+    "place": "Plaza (ejemplo)",
+    "description": "Sube tus fotos desde /admin y aparecerán aquí.",
+    "images": [
+      "/uploads/ejemplo-1.jpg",
+      "/uploads/ejemplo-2.jpg"
+    ]
+  }
+]

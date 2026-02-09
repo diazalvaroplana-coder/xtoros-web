@@ -1,0 +1,10 @@
+[
+  {
+    "id": "post-ejemplo-1",
+    "type": "Crónica",
+    "title": "Publicación de ejemplo (bórrala cuando quieras)",
+    "date": "2026-02-09",
+    "subtitle": "Entradilla breve para presentar la tarde.",
+    "body": "Escribe aquí tu crónica o entrevista con un tono editorial.\n\n- Hechos y contexto\n- Un par de detalles de ambiente\n- Remate final con una idea clara\n"
+  }
+]
